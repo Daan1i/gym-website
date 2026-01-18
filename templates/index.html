@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - PowerFit Gym</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>PowerFit Gym</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/membership">Membership</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Welcome to PowerFit Gym</h2>
+    <p>Your journey to fitness starts here!</p>
+
+    <h3>Gym Highlights</h3>
+    <ul>
+        {% for item in highlights %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 PowerFit Gym. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

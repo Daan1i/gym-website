@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Membership - PowerFit Gym</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>PowerFit Gym</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/membership">Membership</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Membership Plans</h2>
+    <ul>
+        {% for plan in plans %}
+            <li>{{ plan.name }} Membership – {{ plan.price }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 PowerFit Gym. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
